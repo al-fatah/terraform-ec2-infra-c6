@@ -1,0 +1,7 @@
+aws_region          = "ap-southeast-1"
+subnet_cidr         = "172.31.32.0/20"
+instance_type       = "t2.micro"
+key_name            = "your-key-pair"
+instance_name       = "alfatah-ec2"
+security_group_name = "alfatah-sg"
+ssh_cidr            = "203.0.113.10/32"
